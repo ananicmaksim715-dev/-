@@ -1,0 +1,137 @@
+{
+  "seed": 20261211,
+  "reference": "Python math (standard library)",
+  "test_date": "2026-12-11",
+  "total": 13388,
+  "passed": 13388,
+  "failed": 0,
+  "groups": {
+    "sqrt": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 9.085484053695086e+133,
+      "max_relative_error": 2.1925467344870223e-16,
+      "max_scaled_error": 2.1925467344870223e-16
+    },
+    "ln": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "max_scaled_error": 0.0
+    },
+    "log": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 5.684341886080802e-14,
+      "max_relative_error": 2.548371374157254e-16,
+      "max_scaled_error": 2.548371374157254e-16
+    },
+    "sin": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 2.220446049250313e-16,
+      "max_relative_error": 4.317502181097236e-16,
+      "max_scaled_error": 2.220446049250313e-16
+    },
+    "cos": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 2.220446049250313e-16,
+      "max_relative_error": 4.3326627166241265e-16,
+      "max_scaled_error": 2.220446049250313e-16
+    },
+    "tan": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 1.1368683772161603e-13,
+      "max_relative_error": 5.703796542255462e-16,
+      "max_scaled_error": 5.703796542255462e-16
+    },
+    "asin": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 2.220446049250313e-16,
+      "max_relative_error": 5.303951811455326e-16,
+      "max_scaled_error": 2.220446049250313e-16
+    },
+    "acos": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 4.440892098500626e-16,
+      "max_relative_error": 6.853377870870347e-16,
+      "max_scaled_error": 4.440892098500626e-16
+    },
+    "atan": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 2.220446049250313e-16,
+      "max_relative_error": 1.413579880580323e-16,
+      "max_scaled_error": 1.413579880580323e-16
+    },
+    "exp": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 7.61352657140625e+286,
+      "max_relative_error": 5.147909947991745e-16,
+      "max_scaled_error": 5.147909947991745e-16
+    },
+    "pow": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 5.444517870735015e+40,
+      "max_relative_error": 1.3482771030763565e-14,
+      "max_scaled_error": 1.3482771030763565e-14
+    },
+    "sin_large": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 5.551115123125783e-16,
+      "max_relative_error": 2.0965881571667373e-13,
+      "max_scaled_error": 5.551115123125783e-16
+    },
+    "cos_large": {
+      "total": 500,
+      "passed": 500,
+      "max_absolute_error": 4.440892098500626e-16,
+      "max_relative_error": 1.6362638274438932e-14,
+      "max_scaled_error": 4.440892098500626e-16
+    },
+    "boundary": {
+      "total": 21,
+      "passed": 21,
+      "max_absolute_error": 9.9792015476736e+291,
+      "max_relative_error": 6.8751757351642935e-16,
+      "max_scaled_error": 6.8751757351642935e-16
+    },
+    "scientific": {
+      "total": 23,
+      "passed": 23,
+      "max_absolute_error": 2.842170943040401e-14,
+      "max_relative_error": 4.440892098500626e-16,
+      "max_scaled_error": 3.1579677144893343e-16
+    },
+    "graph_samples": {
+      "total": 201,
+      "passed": 201,
+      "max_absolute_error": 2.220446049250313e-16,
+      "max_relative_error": 4.3635287075814924e-08,
+      "max_scaled_error": 2.220446049250313e-16
+    },
+    "programmer": {
+      "total": 6598,
+      "passed": 6598,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "max_scaled_error": 0.0
+    },
+    "error_handling": {
+      "total": 45,
+      "passed": 45,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "max_scaled_error": 0.0
+    }
+  },
+  "failures": []
+}
